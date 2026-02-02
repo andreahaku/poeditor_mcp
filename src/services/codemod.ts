@@ -1,6 +1,7 @@
 import * as fs from 'fs/promises';
 import * as path from 'path';
-import { glob } from 'fast-glob';
+import fg from 'fast-glob';
+const { glob } = fg;
 import { KeyRenameSuggestion } from '@/types/index.js';
 import { HardcodedString } from './key-detector.js';
 
