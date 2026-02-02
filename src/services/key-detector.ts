@@ -1,6 +1,7 @@
 import * as fs from 'fs/promises';
 import * as path from 'path';
-import { glob } from 'fast-glob';
+import fg from 'fast-glob';
+const { glob } = fg;
 import { DetectedKey, I18nFramework, ParseResult, ASTPattern, KeyUsage } from '@/types/index.js';
 
 export type ProgressCallback = (current: number, total: number, message?: string) => void;
